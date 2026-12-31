@@ -1,0 +1,94 @@
+{
+  "episode_slug": "cherry_vu_kb02",
+  "title_label": "Cherry Vu KB2",
+  "title_line1": "HỖN LÁO VỚI CHA MẸ",
+  "title_line2": "HẬU QUẢ TO LỚN VỀ SAU",
+  "work_dir": "D:/Workflow AI/book-video-studio/storage/projects/cherry_vu_kb2",
+  "shared_dir": "D:/Workflow AI/book-video-studio/storage/projects/cherry_vu_shared",
+  "delivery_dir": "C:/Users/Alpha/Downloads/Content T12/Cherry Vu mới/Thanh_Pham_FINAL",
+  "output_mp4_name": "CherryVu_KB02_9x16_FINAL_1080p.mp4",
+  "capcut_draft_name": "CherryVu_KB02_9x16_V2",
+  "capcut_template_dir": "D:/Capcut Du Lieu/CapCut Drafts/KB1_TĐT",
+  "voice_path": "C:/Users/Alpha/Downloads/Content T12/Cherry Vu mới/KB2.mp3",
+  "raw_words_json": "D:/Workflow AI/book-video-studio/storage/projects/cherry_vu_kb2/word_timestamps_raw.json",
+  "script_text": "Một đứa trẻ hỗn không phải do bẩm sinh, mà do cha mẹ đang nuôi sai cách... Nhấn Mua ngay để đặt sách cho gia đình!",
+  "num_map": {
+    "10": "mười"
+  },
+  "gflow": {
+    "profile": "alphacards2025",
+    "project_id": "2fca4a15-9a34-4324-9fbf-75775f4c2b11",
+    "manifest_path": "D:/Workflow AI/book-video-studio/storage/projects/cherry_vu_kb2/video_manifest.json",
+    "model": "omni-1.2-flash",
+    "aspect": "16:9",
+    "resolution": "360p",
+    "upscale_scale": "1080p"
+  },
+  "timeline": {
+    "book_start_s": 118.00,
+    "poster_start_s": 143.75,
+    "poster_dur_s": 4.50,
+    "mockup_dur_s": 4.20
+  },
+  "books": {
+    "physical_cm": [16.0, 24.0],
+    "mockup_headline": "BỘ 3 CUỐN SÁCH CỦA TS. CHERRY VŨ & CỘNG SỰ",
+    "mockup_subtitle": "KHỔ CHUẨN 16 × 24 CM  •  ĐỒNG HÀNH CÙNG CON BẰNG TƯ DUY LINH HOẠT",
+    "poster_pill": "COMBO 3 CUỐN • ƯU ĐÃI ĐỘC QUYỀN",
+    "poster_headline": "BỘ SÁCH CON MÌNH CHẲNG LẼ LẠI VỨT",
+    "poster_subtitle": "CHA MẸ MỞ CON SẼ ỔN THÔI  •  CON MÌNH CHẲNG LẼ LẠI \"VỨT\"?  •  THẾ BÂY GIỜ MẸ MUỐN \"CÁI GIỀ\"?",
+    "poster_button": "ĐẶT TRỌN BỘ NGAY",
+    "volumes": [
+      {
+        "key": "mo",
+        "cover_path": "C:/Users/Alpha/Downloads/Content T12/Cherry Vu mới/Mở.png",
+        "mockup_path": "C:/Users/Alpha/Downloads/Content T12/Cherry Vu mới/Mở mockup.png",
+        "pdf_path": "C:/Users/Alpha/Downloads/Content T12/Cherry Vu mới/CHA MẸ MỞ CON SẼ ỔN THÔI.GNI 2706.pdf",
+        "spine_color": "blue",
+        "yaw_deg": 20.0,
+        "thickness_cm": 2.2
+      },
+      {
+        "key": "vut",
+        "cover_path": "C:/Users/Alpha/Downloads/Content T12/Cherry Vu mới/Vứt.png",
+        "mockup_path": "C:/Users/Alpha/Downloads/Content T12/Cherry Vu mới/Vứt mockup.png",
+        "pdf_path": "C:/Users/Alpha/Downloads/Content T12/Cherry Vu mới/Con mình chẳng lẽ lại vứt (in).pdf",
+        "spine_color": "yellow",
+        "yaw_deg": 0.0,
+        "thickness_cm": 2.6
+      },
+      {
+        "key": "gie",
+        "cover_path": "C:/Users/Alpha/Downloads/Content T12/Cherry Vu mới/Giề.png",
+        "mockup_path": "C:/Users/Alpha/Downloads/Content T12/Cherry Vu mới/Giề mockup.png",
+        "pdf_path": "C:/Users/Alpha/Downloads/Content T12/Cherry Vu mới/THẾ BÂY GIỜ MẸ MUỐN CÁI GIỀ GNI.pdf",
+        "spine_color": "yellow",
+        "yaw_deg": -20.0,
+        "thickness_cm": 2.2
+      }
+    ]
+  },
+  "anime_scenes": [
+    {
+      "id": "01a",
+      "keyframe": "scene_01a.jpg",
+      "start_s": 0.00,
+      "end_s": 6.00,
+      "gen_dur_s": 6,
+      "motion": "Slow gentle push-in in the evening living room; keep the mother's gentle female face and low ponytail strictly consistent and keep all hands planted steadily as the teenage boy frowns defensively."
+    }
+  ],
+  "pdf_pages": [
+    {
+      "vol": "vut",
+      "page": 45,
+      "dur_s": 3.2,
+      "cy_norm": 0.72,
+      "badge": "CON MÌNH CHẲNG LẼ LẠI \"VỨT\"?  •  TRANG 45",
+      "highlights": [
+        {"phrase": "tôn trọng con cái và hành xử đúng mực", "t0": 0.15, "t1": 1.4},
+        {"phrase": "Tình yêu và sự tôn trọng là thứ không thể ép buộc", "t0": 1.45, "t1": 2.8}
+      ]
+    }
+  ]
+}
